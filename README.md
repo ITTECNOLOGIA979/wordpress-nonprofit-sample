@@ -18,8 +18,8 @@ It starts a fresh WordPress in your browser, which takes about 10 to 20 seconds.
 ## Try the events
 
 1. Open the live sample and choose **Events** in the WordPress menu.
-2. Open an upcoming event and change its last day to yesterday under **Event date and place**.
-3. Save it and open the events page. The event is now under "Past events".
+2. Open an upcoming event. Under **Event date and place**, set the first and the last day to yesterday, and write a short recap.
+3. Save it and open the events page. The event is now under "Past events", with your recap.
 
 Tested on WordPress 7.2 and PHP 8.3. If a real site uses a page cache, clear it once a day after midnight, so that the lists change on time.
 
