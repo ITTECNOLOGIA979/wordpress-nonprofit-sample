@@ -1,0 +1,344 @@
+{
+ "$schema": "https://schemas.wp.org/trunk/theme.json",
+ "version": 3,
+ "settings": {
+  "appearanceTools": true,
+  "useRootPaddingAwareAlignments": true,
+  "layout": {
+   "contentSize": "720px",
+   "wideSize": "1180px"
+  },
+  "color": {
+   "defaultPalette": false,
+   "defaultGradients": false,
+   "defaultDuotone": false,
+   "custom": false,
+   "palette": [
+    {
+     "slug": "ink",
+     "name": "Ink",
+     "color": "#14231f"
+    },
+    {
+     "slug": "green",
+     "name": "Night green",
+     "color": "#0f3b31"
+    },
+    {
+     "slug": "leaf",
+     "name": "Leaf green",
+     "color": "#1f6350"
+    },
+    {
+     "slug": "marigold",
+     "name": "Marigold",
+     "color": "#f3b223"
+    },
+    {
+     "slug": "stamp",
+     "name": "Stamp red",
+     "color": "#a92a1c"
+    },
+    {
+     "slug": "mist",
+     "name": "Mist",
+     "color": "#e8f0ec"
+    },
+    {
+     "slug": "white",
+     "name": "White",
+     "color": "#ffffff"
+    }
+   ]
+  },
+  "typography": {
+   "defaultFontSizes": false,
+   "customFontSize": false,
+   "fluid": true,
+   "fontFamilies": [
+    {
+     "slug": "bricolage",
+     "name": "Bricolage Grotesque",
+     "fontFamily": "\"Bricolage Grotesque\", \"Trebuchet MS\", sans-serif",
+     "fontFace": [
+      {
+       "fontFamily": "Bricolage Grotesque",
+       "fontStyle": "normal",
+       "fontWeight": "200 800",
+       "fontDisplay": "swap",
+       "src": [
+        "file:./assets/fonts/bricolage.woff2"
+       ]
+      }
+     ]
+    },
+    {
+     "slug": "serif",
+     "name": "Source Serif",
+     "fontFamily": "\"Source Serif 4\", Georgia, serif",
+     "fontFace": [
+      {
+       "fontFamily": "Source Serif 4",
+       "fontStyle": "normal",
+       "fontWeight": "200 900",
+       "fontDisplay": "swap",
+       "src": [
+        "file:./assets/fonts/source-serif.woff2"
+       ]
+      }
+     ]
+    },
+    {
+     "slug": "courier",
+     "name": "Courier Prime",
+     "fontFamily": "\"Courier Prime\", \"Courier New\", monospace",
+     "fontFace": [
+      {
+       "fontFamily": "Courier Prime",
+       "fontStyle": "normal",
+       "fontWeight": "700",
+       "fontDisplay": "swap",
+       "src": [
+        "file:./assets/fonts/courier-prime-bold.woff2"
+       ]
+      }
+     ]
+    }
+   ],
+   "fontSizes": [
+    {
+     "slug": "small",
+     "name": "Small",
+     "size": "0.94rem",
+     "fluid": false
+    },
+    {
+     "slug": "medium",
+     "name": "Text",
+     "size": "1.125rem",
+     "fluid": false
+    },
+    {
+     "slug": "large",
+     "name": "Large text",
+     "size": "1.32rem",
+     "fluid": {
+      "min": "1.2rem",
+      "max": "1.32rem"
+     }
+    },
+    {
+     "slug": "subheading",
+     "name": "Small heading",
+     "size": "1.5rem",
+     "fluid": {
+      "min": "1.3rem",
+      "max": "1.5rem"
+     }
+    },
+    {
+     "slug": "heading",
+     "name": "Heading",
+     "size": "2.35rem",
+     "fluid": {
+      "min": "1.8rem",
+      "max": "2.35rem"
+     }
+    },
+    {
+     "slug": "title",
+     "name": "Page heading",
+     "size": "3.9rem",
+     "fluid": {
+      "min": "2.5rem",
+      "max": "3.9rem"
+     }
+    }
+   ]
+  },
+  "spacing": {
+   "defaultSpacingSizes": false,
+   "spacingSizes": [
+    {
+     "slug": "s",
+     "name": "Small",
+     "size": "1rem"
+    },
+    {
+     "slug": "m",
+     "name": "Medium",
+     "size": "1.75rem"
+    },
+    {
+     "slug": "l",
+     "name": "Large",
+     "size": "clamp(2.5rem, 5vw, 4rem)"
+    },
+    {
+     "slug": "xl",
+     "name": "Section",
+     "size": "clamp(3.5rem, 8vw, 6.5rem)"
+    }
+   ]
+  }
+ },
+ "styles": {
+  "color": {
+   "background": "var(--wp--preset--color--white)",
+   "text": "var(--wp--preset--color--ink)"
+  },
+  "typography": {
+   "fontFamily": "var(--wp--preset--font-family--serif)",
+   "fontSize": "var(--wp--preset--font-size--medium)",
+   "lineHeight": "1.6"
+  },
+  "spacing": {
+   "blockGap": "1.25rem",
+   "padding": {
+    "left": "clamp(1.25rem, 4vw, 2.5rem)",
+    "right": "clamp(1.25rem, 4vw, 2.5rem)"
+   }
+  },
+  "elements": {
+   "heading": {
+    "typography": {
+     "fontFamily": "var(--wp--preset--font-family--bricolage)",
+     "fontWeight": "750",
+     "lineHeight": "1.1",
+     "letterSpacing": "-0.015em"
+    }
+   },
+   "h1": {
+    "typography": {
+     "fontSize": "var(--wp--preset--font-size--title)",
+     "fontWeight": "800",
+     "lineHeight": "1.02",
+     "letterSpacing": "-0.03em"
+    }
+   },
+   "h2": {
+    "typography": {
+     "fontSize": "var(--wp--preset--font-size--heading)"
+    }
+   },
+   "h3": {
+    "typography": {
+     "fontSize": "var(--wp--preset--font-size--subheading)"
+    }
+   },
+   "link": {
+    "color": {
+     "text": "var(--wp--preset--color--leaf)"
+    },
+    ":hover": {
+     "color": {
+      "text": "var(--wp--preset--color--green)"
+     }
+    }
+   },
+   "button": {
+    "border": {
+     "radius": "6px"
+    },
+    "color": {
+     "background": "var(--wp--preset--color--green)",
+     "text": "var(--wp--preset--color--white)"
+    },
+    "typography": {
+     "fontFamily": "var(--wp--preset--font-family--bricolage)",
+     "fontWeight": "700",
+     "fontSize": "1.06rem",
+     "lineHeight": "1.2"
+    },
+    "spacing": {
+     "padding": {
+      "top": "0.9rem",
+      "bottom": "0.9rem",
+      "left": "1.4rem",
+      "right": "1.4rem"
+     }
+    },
+    ":hover": {
+     "color": {
+      "background": "var(--wp--preset--color--leaf)",
+      "text": "var(--wp--preset--color--white)"
+     }
+    }
+   }
+  },
+  "blocks": {
+   "core/navigation": {
+    "typography": {
+     "fontSize": "1.06rem"
+    },
+    "elements": {
+     "link": {
+      "color": {
+       "text": "var(--wp--preset--color--ink)"
+      },
+      "typography": {
+       "textDecoration": "none"
+      }
+     }
+    }
+   },
+   "core/site-title": {
+    "typography": {
+     "fontFamily": "var(--wp--preset--font-family--bricolage)",
+     "fontWeight": "800",
+     "fontSize": "1.5rem",
+     "letterSpacing": "-0.03em"
+    },
+    "elements": {
+     "link": {
+      "color": {
+       "text": "var(--wp--preset--color--green)"
+      },
+      "typography": {
+       "textDecoration": "none"
+      }
+     }
+    }
+   },
+   "core/post-date": {
+    "typography": {
+     "fontFamily": "var(--wp--preset--font-family--bricolage)",
+     "fontSize": "var(--wp--preset--font-size--small)"
+    },
+    "color": {
+     "text": "#3d5049"
+    }
+   },
+   "core/post-title": {
+    "elements": {
+     "link": {
+      "color": {
+       "text": "var(--wp--preset--color--ink)"
+      }
+     }
+    }
+   }
+  }
+ },
+ "templateParts": [
+  {
+   "name": "header",
+   "title": "Header",
+   "area": "header"
+  },
+  {
+   "name": "footer",
+   "title": "Footer",
+   "area": "footer"
+  }
+ ],
+ "customTemplates": [
+  {
+   "name": "page-wide",
+   "title": "Page without title",
+   "postTypes": [
+    "page"
+   ]
+  }
+ ]
+}

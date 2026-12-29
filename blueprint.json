@@ -1,0 +1,52 @@
+{
+ "$schema": "https://playground.wordpress.net/blueprint-schema.json",
+ "meta": {
+  "title": "Sample nonprofit website",
+  "description": "Sample WordPress theme and events tool. The organisation is invented.",
+  "author": "sample"
+ },
+ "landingPage": "/",
+ "preferredVersions": {
+  "php": "8.3",
+  "wp": "latest"
+ },
+ "features": {
+  "networking": false
+ },
+ "steps": [
+  {
+   "step": "installPlugin",
+   "pluginData": {
+    "resource": "url",
+    "url": "https://raw.githubusercontent.com/ITTECNOLOGIA979/wordpress-nonprofit-sample/main/install/event-dates.zip"
+   },
+   "options": {
+    "activate": true
+   }
+  },
+  {
+   "step": "installTheme",
+   "themeData": {
+    "resource": "url",
+    "url": "https://raw.githubusercontent.com/ITTECNOLOGIA979/wordpress-nonprofit-sample/main/install/evening-shelf.zip"
+   },
+   "options": {
+    "activate": true
+   }
+  },
+  {
+   "step": "installPlugin",
+   "pluginData": {
+    "resource": "url",
+    "url": "https://raw.githubusercontent.com/ITTECNOLOGIA979/wordpress-nonprofit-sample/main/install/evening-shelf-sample.zip"
+   },
+   "options": {
+    "activate": true
+   }
+  },
+  {
+   "step": "runPHP",
+   "code": "<?php require '/wordpress/wp-load.php'; flush_rewrite_rules();"
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+<!-- wp:template-part {"slug":"header","tagName":"header"} /-->
+
+<!-- wp:group {"tagName":"main","style":{"spacing":{"padding":{"top":"var:preset|spacing|l","bottom":"var:preset|spacing|xl"},"blockGap":"var:preset|spacing|m"}},"layout":{"type":"constrained"}} -->
+<main class="wp-block-group" style="padding-top:var(--wp--preset--spacing--l);padding-bottom:var(--wp--preset--spacing--xl)"><!-- wp:heading {"level":1,"align":"wide"} --><h1 class="wp-block-heading alignwide">News from the libraries</h1><!-- /wp:heading -->
+<!-- wp:query {"query":{"perPage":9,"postType":"post","order":"desc","orderBy":"date","inherit":true},"align":"wide","className":"news-list"} -->
+<div class="wp-block-query alignwide news-list"><!-- wp:post-template {"style":{"spacing":{"blockGap":"2.5rem"}},"layout":{"type":"grid","minimumColumnWidth":"18rem"}} -->
+<!-- wp:post-featured-image {"isLink":true,"aspectRatio":"3/2"} /-->
+<!-- wp:post-date /-->
+<!-- wp:post-title {"level":2,"isLink":true,"fontSize":"subheading"} /-->
+<!-- wp:post-excerpt {"excerptLength":24} /-->
+<!-- /wp:post-template -->
+<!-- wp:query-pagination --><!-- wp:query-pagination-previous /--><!-- wp:query-pagination-next /--><!-- /wp:query-pagination -->
+<!-- wp:query-no-results --><!-- wp:paragraph --><p>Nothing found. Try another word.</p><!-- /wp:paragraph --><!-- /wp:query-no-results --></div>
+<!-- /wp:query --></main>
+<!-- /wp:group -->
+
+<!-- wp:template-part {"slug":"footer","tagName":"footer"} /-->
